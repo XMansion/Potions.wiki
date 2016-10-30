@@ -18,7 +18,11 @@ Since we want this config to persit we are saving it to **bash_profile**.
     source ~/.bash_profile
 
 for zsh just source bash_profile in .zshrc
+
+## Gradle Daemon##
 > org.gradle.daemon=true
 
 The above line directs gradle to run in daemon mode. This drastically reduces the build time for our applications
 However downside will be a process running for gradle to latch onto whenever a build is requested (Not a downside actually, you are running too many processes already)
+
+Refer [this link](https://docs.gradle.org/current/userguide/gradle_daemon.html) for more details on daemons
