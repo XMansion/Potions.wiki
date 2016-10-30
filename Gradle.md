@@ -13,7 +13,12 @@ Since we want this config to persit we are saving it to **bash_profile**.
     echo '# Adding Gradle to system path
     export GRADLE_HOME=/usr/local/gradle/gradle-3.1
     PATH=$GRADLE_HOME/bin:$PATH
-    export PATH' >> ~/.bash_profile &&\
+    export PATH
+    export GRADLE_OPTS="-Dorg.gradle.daemon=true"' >> ~/.bash_profile &&\
     source ~/.bash_profile
 
 for zsh just source bash_profile in .zshrc
+> org.gradle.daemon=true
+
+The above line directs gradle to run in daemon mode. This drastically reduces the build time for our applications
+However downside will be a process running for gradle to latch onto whenever a build is requested (Not a downside actually, you are running too many processes already)
