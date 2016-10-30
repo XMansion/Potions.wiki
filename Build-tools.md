@@ -1,3 +1,3 @@
 #Build Tools#
   * Gradle
-   + [Setup]
+   + [Setup](https://github.com/XMansion/Potions/wiki/Gradle)
