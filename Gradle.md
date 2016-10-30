@@ -6,13 +6,14 @@ Check your version and make sure you have the correct version of java (Refer the
 User the following commands to unzip the file you just downloaded.
 What we are doing here is unzipping the contents to /usr/local/gradle and then adding this to **GRADLE_HOME** env variable.
 And adding **GRADLE_HOME** back to **PATH**
-Since we want this config to persit we are saving it to bash_profile.
+Since we want this config to persit we are saving it to **bash_profile**.
 
-`
-unzip ~/Downloads/gradle-3.1-all.zip -d /usr/local/gradle/ &&\
-echo '# Adding Gradle to system path
-export GRADLE_HOME=/usr/local/gradle/gradle-3.1
-PATH=$GRADLE_HOME/bin:$PATH
-export PATH' >> ~/.bash_profile &&\
-source ~/.bash_profile
-`
+    unzip ~/Downloads/gradle-3.1-all.zip -d /usr/local/gradle/ &&\
+    
+    echo '# Adding Gradle to system path
+    export GRADLE_HOME=/usr/local/gradle/gradle-3.1
+    PATH=$GRADLE_HOME/bin:$PATH
+    export PATH' >> ~/.bash_profile &&\
+    source ~/.bash_profile
+
+for zsh just source bash_profile in .zshrc
